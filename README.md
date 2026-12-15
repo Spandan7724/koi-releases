@@ -1,6 +1,6 @@
 <p align="center"><img src="icon.png" width="112" alt="Koi logo"></p>
 <h1 align="center">Koi</h1>
-<p align="center">A quiet, offline PDF reader for Android that remembers your place.</p>
+<p align="center">An offline PDF reader for Android.</p>
 <p align="center"><a href="https://github.com/Spandan7724/koi-releases/releases/latest"><b>Download the latest APK</b></a></p>
 
 <p align="center">
@@ -38,10 +38,10 @@ To update, install the newer APK over the old one. Your history and bookmarks st
 
 Koi needs Android 9 or newer. Some features depend on PDF support in Android itself:
 
-| | Android 15 and newer | Android 12 to 14 | Android 9 to 11 |
-|---|---|---|---|
-| Reading, contents, bookmarks, folders | Yes | Yes | Yes |
-| Find, copy, PDF links, locked PDFs | Yes | With a recent system update | No |
+|                                       | Android 15 and newer | Android 12 to 14            | Android 9 to 11 |
+| ------------------------------------- | -------------------- | --------------------------- | --------------- |
+| Reading, contents, bookmarks, folders | Yes                  | Yes                         | Yes             |
+| Find, copy, PDF links, locked PDFs    | Yes                  | With a recent system update | No              |
 
 ## Privacy
 
